@@ -1,0 +1,124 @@
+/* style.css - Modernes Design für Handy-Tagebuch, inspiriert von Apple Website */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  --bg: #f8f8f8;
+  --card: #ffffff;
+  --text: #1c1c1c;
+  --text-muted: #555;
+  --accent: #0071e3;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f0f0f0, #ffffff);
+  border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.week {
+  margin-bottom: 60px;
+}
+
+.week h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.day {
+  background: var(--card);
+  padding: 25px 20px;
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.day:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.day h3 {
+  margin: 0 0 8px 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.day p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+#fazit {
+  background: var(--card);
+  padding: 35px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 3px solid var(--accent);
+  margin-bottom: 50px;
+}
+
+#fazit h2 {
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+/* Diagramm am Schluss */
+.chart-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 40px auto;
+  background: var(--card);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+canvas {
+  width: 100%;
+  height: 400px;
+}
+
+/* Fade-In Animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
